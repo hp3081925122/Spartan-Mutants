@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "greatsword"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_greatsword"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_shoulder_pad"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_greatsword"
+  }
+}

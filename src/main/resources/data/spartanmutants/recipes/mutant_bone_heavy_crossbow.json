@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "heavy_crossbow"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_heavy_crossbow"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_pelvis"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_heavy_crossbow"
+  }
+}

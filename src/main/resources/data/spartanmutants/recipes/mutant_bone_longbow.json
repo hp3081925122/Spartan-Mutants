@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_longbow"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_rib"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_longbow"
+  }
+}

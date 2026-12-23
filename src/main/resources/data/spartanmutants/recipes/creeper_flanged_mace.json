@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_flanged_mace"
+  },
+  "trophy": {
+    "item": "mutantmonsters:creeper_shard"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:creeper_flanged_mace"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_katana"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_rib"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_katana"
+  }
+}

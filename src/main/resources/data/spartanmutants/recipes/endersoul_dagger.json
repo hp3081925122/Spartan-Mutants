@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "dagger"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_dagger"
+  },
+  "trophy": {
+    "item": "mutantmonsters:endersoul_hand"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:endersoul_dagger"
+  }
+}

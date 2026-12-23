@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_boomerang"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_pelvis"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_boomerang"
+  }
+}

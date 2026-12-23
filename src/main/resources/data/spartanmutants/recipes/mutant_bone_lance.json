@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_lance"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_limb"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_lance"
+  }
+}

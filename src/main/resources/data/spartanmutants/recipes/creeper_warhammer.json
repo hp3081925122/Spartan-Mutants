@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "warhammer"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_warhammer"
+  },
+  "trophy": {
+    "item": "mutantmonsters:creeper_shard"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:creeper_warhammer"
+  }
+}

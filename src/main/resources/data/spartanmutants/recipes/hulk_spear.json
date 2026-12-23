@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_spear"
+  },
+  "trophy": {
+    "item": "mutantmonsters:hulk_hammer"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:hulk_spear"
+  }
+}

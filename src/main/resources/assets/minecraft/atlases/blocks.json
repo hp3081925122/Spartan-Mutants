@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:paletted_permutations",
+      "textures": [
+        "spartanweaponry:item/diamond_battle_hammer",
+        "spartanweaponry:item/diamond_battleaxe",
+        "spartanweaponry:item/diamond_boomerang",
+        "spartanweaponry:item/diamond_dagger",
+        "spartanweaponry:item/diamond_flanged_mace",
+        "spartanweaponry:item/diamond_glaive",
+        "spartanweaponry:item/diamond_greatsword",
+        "spartanweaponry:item/diamond_halberd",
+        "spartanweaponry:item/diamond_heavy_crossbow_loaded",
+        "spartanweaponry:item/diamond_heavy_crossbow_pulling_0",
+        "spartanweaponry:item/diamond_heavy_crossbow_pulling_1",
+        "spartanweaponry:item/diamond_heavy_crossbow_pulling_2",
+        "spartanweaponry:item/diamond_heavy_crossbow_standby",
+        "spartanweaponry:item/diamond_javelin",
+        "spartanweaponry:item/diamond_katana",
+        "spartanweaponry:item/diamond_lance",
+        "spartanweaponry:item/diamond_longbow_pulling_0",
+        "spartanweaponry:item/diamond_longbow_pulling_1",
+        "spartanweaponry:item/diamond_longbow_pulling_2",
+        "spartanweaponry:item/diamond_longbow_standby",
+        "spartanweaponry:item/diamond_longsword",
+        "spartanweaponry:item/diamond_parrying_dagger",
+        "spartanweaponry:item/diamond_pike",
+        "spartanweaponry:item/diamond_quarterstaff",
+        "spartanweaponry:item/diamond_rapier",
+        "spartanweaponry:item/diamond_saber",
+        "spartanweaponry:item/diamond_scythe",
+        "spartanweaponry:item/diamond_spear",
+        "spartanweaponry:item/diamond_throwing_knife",
+        "spartanweaponry:item/diamond_tomahawk",
+        "spartanweaponry:item/diamond_warhammer"
+      ],
+      "palette_key": "spartanmutants:palettes/key",
+      "permutations": {
+        "spartanmutants_mutant_bone": "spartanmutants:palettes/mutant_bone",
+        "spartanmutants_hulk": "spartanmutants:palettes/hulk",
+        "spartanmutants_creeper": "spartanmutants:palettes/creeper",
+        "spartanmutants_endersoul": "spartanmutants:palettes/endersoul"
+      }
+    }
+  ]
+}

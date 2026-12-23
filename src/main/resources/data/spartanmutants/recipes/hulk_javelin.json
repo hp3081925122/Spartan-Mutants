@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_javelin"
+  },
+  "trophy": {
+    "item": "mutantmonsters:hulk_hammer"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:hulk_javelin"
+  }
+}

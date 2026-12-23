@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "scythe"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_scythe"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_rib"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_scythe"
+  }
+}

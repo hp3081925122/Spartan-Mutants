@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_lance"
+  },
+  "trophy": {
+    "item": "mutantmonsters:creeper_shard"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:creeper_lance"
+  }
+}

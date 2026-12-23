@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_battle_hammer"
+  },
+  "trophy": {
+    "item": "mutantmonsters:creeper_shard"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:creeper_battle_hammer"
+  }
+}

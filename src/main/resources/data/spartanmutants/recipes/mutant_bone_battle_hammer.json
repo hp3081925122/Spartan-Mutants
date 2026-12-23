@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_battle_hammer"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_skull"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_battle_hammer"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartanweaponry:diamond_spear"
+  },
+  "trophy": {
+    "item": "mutantmonsters:mutant_skeleton_limb"
+  },
+  "result": {
+    "count": 1,
+    "item": "spartanmutants:mutant_bone_spear"
+  }
+}
