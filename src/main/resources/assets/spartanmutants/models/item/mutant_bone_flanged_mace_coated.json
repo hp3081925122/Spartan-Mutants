@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/flanged_mace",
+  "textures": {
+    "layer0": "spartan_weaponry_unofficial:item/diamond_flanged_mace_spartanmutants_mutant_bone",
+    "layer1": "spartan_weaponry_unofficial:item/coating/flanged_mace"
+  }
+}

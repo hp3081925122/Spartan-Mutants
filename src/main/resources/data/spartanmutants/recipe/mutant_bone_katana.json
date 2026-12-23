@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": "spartan_weaponry_unofficial:diamond_katana",
+  "trophy": "mutantmonsters:mutant_skeleton_rib",
+  "result": {
+    "count": 1,
+    "id": "spartanmutants:mutant_bone_katana"
+  }
+}

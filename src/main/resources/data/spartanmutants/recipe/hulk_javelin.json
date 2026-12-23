@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": "spartan_weaponry_unofficial:javelin_diamond",
+  "trophy": "mutantmonsters:hulk_hammer",
+  "result": {
+    "count": 1,
+    "id": "spartanmutants:hulk_javelin"
+  }
+}

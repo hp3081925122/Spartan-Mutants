@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "glaive"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": "spartan_weaponry_unofficial:diamond_glaive",
+  "trophy": "mutantmonsters:endersoul_hand",
+  "result": {
+    "count": 1,
+    "id": "spartanmutants:endersoul_glaive"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "warhammer"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": "spartan_weaponry_unofficial:diamond_warhammer",
+  "trophy": "mutantmonsters:hulk_hammer",
+  "result": {
+    "count": 1,
+    "id": "spartanmutants:hulk_warhammer"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:paletted_permutations",
+      "textures": [
+        "spartan_weaponry_unofficial:item/diamond_battle_hammer",
+        "spartan_weaponry_unofficial:item/diamond_battleaxe",
+        "spartan_weaponry_unofficial:item/diamond_boomerang",
+        "spartan_weaponry_unofficial:item/diamond_dagger",
+        "spartan_weaponry_unofficial:item/diamond_flanged_mace",
+        "spartan_weaponry_unofficial:item/diamond_glaive",
+        "spartan_weaponry_unofficial:item/diamond_greatsword",
+        "spartan_weaponry_unofficial:item/diamond_halberd",
+        "spartan_weaponry_unofficial:item/diamond_heavy_crossbow_loaded",
+        "spartan_weaponry_unofficial:item/diamond_heavy_crossbow_pulling_0",
+        "spartan_weaponry_unofficial:item/diamond_heavy_crossbow_pulling_1",
+        "spartan_weaponry_unofficial:item/diamond_heavy_crossbow_pulling_2",
+        "spartan_weaponry_unofficial:item/diamond_heavy_crossbow_standby",
+        "spartan_weaponry_unofficial:item/diamond_javelin",
+        "spartan_weaponry_unofficial:item/diamond_katana",
+        "spartan_weaponry_unofficial:item/diamond_lance",
+        "spartan_weaponry_unofficial:item/diamond_longbow_pulling_0",
+        "spartan_weaponry_unofficial:item/diamond_longbow_pulling_1",
+        "spartan_weaponry_unofficial:item/diamond_longbow_pulling_2",
+        "spartan_weaponry_unofficial:item/diamond_longbow_standby",
+        "spartan_weaponry_unofficial:item/diamond_longsword",
+        "spartan_weaponry_unofficial:item/diamond_parrying_dagger",
+        "spartan_weaponry_unofficial:item/diamond_pike",
+        "spartan_weaponry_unofficial:item/diamond_quarterstaff",
+        "spartan_weaponry_unofficial:item/diamond_rapier",
+        "spartan_weaponry_unofficial:item/diamond_saber",
+        "spartan_weaponry_unofficial:item/diamond_scythe",
+        "spartan_weaponry_unofficial:item/diamond_spear",
+        "spartan_weaponry_unofficial:item/diamond_throwing_knife",
+        "spartan_weaponry_unofficial:item/diamond_tomahawk",
+        "spartan_weaponry_unofficial:item/diamond_warhammer"
+      ],
+      "palette_key": "spartanmutants:palettes/key",
+      "permutations": {
+        "spartanmutants_mutant_bone": "spartanmutants:palettes/mutant_bone",
+        "spartanmutants_hulk": "spartanmutants:palettes/hulk",
+        "spartanmutants_creeper": "spartanmutants:palettes/creeper",
+        "spartanmutants_endersoul": "spartanmutants:palettes/endersoul"
+      }
+    }
+  ]
+}

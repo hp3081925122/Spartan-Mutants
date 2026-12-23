@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "longsword"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": "spartan_weaponry_unofficial:diamond_longsword",
+  "trophy": "mutantmonsters:creeper_shard",
+  "result": {
+    "count": 1,
+    "id": "spartanmutants:creeper_longsword"
+  }
+}
