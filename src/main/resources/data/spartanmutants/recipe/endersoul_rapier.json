@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartan_weaponry_unofficial:diamond_rapier"
+  },
+  "trophy": {
+    "item": "mutantmonsters:endersoul_hand"
+  },
+  "result": {
+    "count": 1,
+    "id": "spartanmutants:endersoul_rapier"
+  }
+}

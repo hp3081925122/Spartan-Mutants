@@ -1,0 +1,6 @@
+{
+  "sources": [
+    { "type": "minecraft:single", "resource": "minecraft:mob_effect/weakness", "sprite": "spartanmutants:fracture" },
+    { "type": "minecraft:single", "resource": "minecraft:mob_effect/nausea", "sprite": "spartanmutants:stun" }
+  ]
+}

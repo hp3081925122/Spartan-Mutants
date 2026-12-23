@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ],
+  "type": "spartanmutants:weapon_upgrade",
+  "base": {
+    "item": "spartan_weaponry_unofficial:javelin_diamond"
+  },
+  "trophy": {
+    "item": "mutantmonsters:creeper_shard"
+  },
+  "result": {
+    "count": 1,
+    "id": "spartanmutants:creeper_javelin"
+  }
+}
